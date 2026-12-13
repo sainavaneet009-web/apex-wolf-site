@@ -1,0 +1,4 @@
+/assets/books/*
+  Cache-Control: no-cache, must-revalidate
+  Content-Disposition: attachment
+  Content-Type: application/pdf
